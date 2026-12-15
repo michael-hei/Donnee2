@@ -1,0 +1,32 @@
+{
+  "ville": "Antsirabe",
+  "pays": "Madagascar",
+  "lat": -19.8659,
+  "lon": 47.0333,
+  "collected_at_utc": "20261215T082022Z",
+  "source": "openweathermap_air_pollution",
+  "api_response": {
+    "coord": {
+      "lon": 47.0333,
+      "lat": -19.8659
+    },
+    "list": [
+      {
+        "main": {
+          "aqi": 1
+        },
+        "components": {
+          "co": 76.45,
+          "no": 0.01,
+          "no2": 0.03,
+          "o3": 29.88,
+          "so2": 0.02,
+          "pm2_5": 0.79,
+          "pm10": 1.63,
+          "nh3": 0.24
+        },
+        "dt": 1797322822
+      }
+    ]
+  }
+}
