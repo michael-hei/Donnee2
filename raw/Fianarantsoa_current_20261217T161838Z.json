@@ -1,0 +1,32 @@
+{
+  "ville": "Fianarantsoa",
+  "pays": "Madagascar",
+  "lat": -21.4536,
+  "lon": 47.0854,
+  "collected_at_utc": "20261217T161838Z",
+  "source": "openweathermap_air_pollution",
+  "api_response": {
+    "coord": {
+      "lon": 47.0854,
+      "lat": -21.4536
+    },
+    "list": [
+      {
+        "main": {
+          "aqi": 1
+        },
+        "components": {
+          "co": 80.27,
+          "no": 0,
+          "no2": 0.32,
+          "o3": 14.42,
+          "so2": 0.05,
+          "pm2_5": 0.68,
+          "pm10": 0.91,
+          "nh3": 0.38
+        },
+        "dt": 1797524317
+      }
+    ]
+  }
+}
