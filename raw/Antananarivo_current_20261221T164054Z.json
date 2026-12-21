@@ -1,0 +1,32 @@
+{
+  "ville": "Antananarivo",
+  "pays": "Madagascar",
+  "lat": -18.8792,
+  "lon": 47.5079,
+  "collected_at_utc": "20261221T164054Z",
+  "source": "openweathermap_air_pollution",
+  "api_response": {
+    "coord": {
+      "lon": 47.5079,
+      "lat": -18.8792
+    },
+    "list": [
+      {
+        "main": {
+          "aqi": 1
+        },
+        "components": {
+          "co": 104.61,
+          "no": 0,
+          "no2": 0.47,
+          "o3": 15.15,
+          "so2": 0.17,
+          "pm2_5": 1.08,
+          "pm10": 2.02,
+          "nh3": 0.55
+        },
+        "dt": 1797871254
+      }
+    ]
+  }
+}
