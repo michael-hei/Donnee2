@@ -1,0 +1,32 @@
+{
+  "ville": "Toamasina",
+  "pays": "Madagascar",
+  "lat": -18.1492,
+  "lon": 49.4023,
+  "collected_at_utc": "20261227T113727Z",
+  "source": "openweathermap_air_pollution",
+  "api_response": {
+    "coord": {
+      "lon": 49.4023,
+      "lat": -18.1492
+    },
+    "list": [
+      {
+        "main": {
+          "aqi": 1
+        },
+        "components": {
+          "co": 101.12,
+          "no": 0.04,
+          "no2": 0.14,
+          "o3": 10.99,
+          "so2": 0.04,
+          "pm2_5": 0.76,
+          "pm10": 1.08,
+          "nh3": 0.11
+        },
+        "dt": 1798371447
+      }
+    ]
+  }
+}
