@@ -1,0 +1,32 @@
+{
+  "ville": "Mahajanga",
+  "pays": "Madagascar",
+  "lat": -15.7167,
+  "lon": 46.3167,
+  "collected_at_utc": "20261229T195052Z",
+  "source": "openweathermap_air_pollution",
+  "api_response": {
+    "coord": {
+      "lon": 46.3167,
+      "lat": -15.7167
+    },
+    "list": [
+      {
+        "main": {
+          "aqi": 1
+        },
+        "components": {
+          "co": 76.9,
+          "no": 0,
+          "no2": 0.09,
+          "o3": 11.86,
+          "so2": 0.01,
+          "pm2_5": 0.53,
+          "pm10": 1.1,
+          "nh3": 0.4
+        },
+        "dt": 1798573852
+      }
+    ]
+  }
+}
